@@ -1,0 +1,47 @@
+# ==========================
+# FastAPI
+# ==========================
+fastapi
+uvicorn[standard]
+
+# ==========================
+# Database
+# ==========================
+sqlalchemy
+pymysql
+alembic
+
+# ==========================
+# Environment
+# ==========================
+python-dotenv
+
+# ==========================
+# Validation
+# ==========================
+pydantic
+email-validator
+
+# ==========================
+# Authentication
+# ==========================
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt==4.0.1
+
+# ==========================
+# Multipart/Form
+# ==========================
+python-multipart
+
+# ==========================
+# Testing
+# ==========================
+pytest
+httpx
+
+# ==========================
+# Development
+# ==========================
+black
+isort
